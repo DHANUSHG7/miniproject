@@ -1,0 +1,93 @@
+.home-content h2{
+    font-size: 39px;
+    color: #fff;
+}
+/* .heroslider img {
+    height: 100vh;
+} */
+.home-content .home-content1  {
+    left: 20%;
+    top: 35%;
+    text-align: left;
+}
+#navbarNav li:hover a{
+    color: #f35525;
+    border-radius: 20px;
+    /* padding: 4px; */
+}
+.summa h2{
+    font-size: 27px;
+    font-weight: 600;
+}
+.summa1{
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 15px;
+}
+.Video{
+    background: url(imgs/video-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+.Video-img{
+    width: 70%;
+    margin-left: 15%;
+    border-radius: 20px;
+    margin-top: 5%;
+    
+}
+.video-frame{
+    margin-top: 25%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: #ffeee9;
+    /* width: 18%;
+    height: 5%; */
+    padding: 20px;
+    border-radius: 25px;
+    font-weight: 600;
+
+}
+.video-frame h1{
+    color: #f35525;
+}
+.nav-link:active{
+    background-color: #f35525;
+}
+.dummy p{
+   background-color: #ffeee9;
+   padding: 10px;  
+}
+.dummy h4{
+    color: #f35525;
+}
+.card-body button{
+    background-color: rgb(32, 22, 22);
+    color: #fff;
+    padding: 5px;
+    width: 170px;
+    border-radius: 15px;
+}
+.card-body button:hover{
+    background-color: #f35525;
+    border: none;
+
+}
+.card-body h5{
+    font-weight: 600;
+}
+.details{
+    background-image: url(imgs/contact-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+}
+.icon{
+    font-size: 30px;
+    
+}
+footer{
+    margin-top: 400px;
+}
